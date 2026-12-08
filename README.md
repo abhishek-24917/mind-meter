@@ -3,22 +3,26 @@
 
 Mind Meter is a machine learning project that explores the relationship between social media usage patterns and student mental health.
 
-The project includes a Python backend, a web-based frontend, a Jupyter notebook for analysis, a dataset, and a saved machine learning model.
+The project includes a FastAPI backend, a web frontend, a Jupyter notebook for analysis, a student dataset, and a saved machine learning model.
 
 ## Features
 
 - Data preprocessing and preparation
-- Exploratory data analysis
+- Exploratory data analysis in Jupyter Notebook
 - Machine learning model integration
+- Prediction API built with FastAPI
 - Web interface built with HTML, CSS, and JavaScript
-- Backend API for connecting the frontend to the model
 
-## Technologies
+## Technologies Used
 
 - Python
 - Pandas
 - NumPy
 - Scikit-learn
+- Joblib
+- FastAPI
+- Uvicorn
+- Pydantic
 - Jupyter Notebook
 - HTML, CSS, and JavaScript
 - Render (backend hosting)
@@ -40,35 +44,51 @@ mind-meter/
 └── .gitignore
 ```
 
-> The structure above reflects the files visible in the project screenshot. Local environment folders and Python cache files are intentionally excluded.
-
 ## Dataset
 
 The project uses `Student Social Media And Mental Health Impact.csv`.
 
-The visible dataset columns include student details and usage-related information such as age, gender, country, academic level, most-used platform, purpose of use, daily usage hours, daily unlocks, study hours, and physical activity hours.
+The dataset includes student information and usage-related features such as age, gender, country, academic level, most-used platform, purpose of use, average daily usage hours, daily unlocks, study hours, physical activity hours, sleep hours, and stress level.
 
 ## Machine Learning Model
 
-The saved model file is:
+The trained model is saved as `Mental_Health_Model.pkl` and loaded by the backend using Joblib.
 
-`Mental_Health_Model.pkl`
+The API accepts student information and returns a predicted mental health score.
 
-The backend uses this file as part of the project's machine learning workflow. Keep it in the repository if `main.py` loads it at runtime.
+## Installation and Local Setup
 
-## Running Locally
+### 1. Clone the repository
 
-1. Clone or download this repository using GitHub's **Code** button.
-2. Open a terminal in the project folder.
-3. Install the dependencies:
+```bash
+git clone https://github.com/abhishek-24917/mind-meter.git
+cd mind-meter
+```
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+### 2. Create and activate a virtual environment (recommended)
 
-4. Start the backend using the command configured for `main.py`.
+Windows:
 
-The exact start command depends on how the application is configured.
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Start the backend API
+
+```bash
+uvicorn main:app --reload
+```
+
+The API will be available locally at `http://127.0.0.1:8000`.
+
+FastAPI interactive API documentation is available at `http://127.0.0.1:8000/docs`.
 
 ## Deployment
 
@@ -76,7 +96,7 @@ The exact start command depends on how the application is configured.
 
 https://mind-meter-api.onrender.com
 
-**Frontend:** Deployed with GitHub Pages. Add the published GitHub Pages URL here once confirmed.
+**Frontend:** Deployed using GitHub Pages.
 
 ## Author
 
