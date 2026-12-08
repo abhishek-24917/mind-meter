@@ -19,6 +19,11 @@ The project includes a FastAPI backend, a web frontend, a Jupyter notebook for a
 
 ![Mind Meter Homepage](mind-meter-homepage.png)
 
+### Prediction Results
+
+![Mind Meter Prediction](mind-meter-prediction.png)
+
+
 ## Technologies Used
 
 - Python
