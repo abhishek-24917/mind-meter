@@ -107,7 +107,9 @@ FastAPI interactive API documentation is available at `http://127.0.0.1:8000/doc
 
 https://mind-meter-api.onrender.com
 
-**Frontend:** Deployed using GitHub Pages.
+**Frontend (GitHub Pages):**
+
+https://abhishek-24917.github.io/mind-meter/
 
 ## Author
 
