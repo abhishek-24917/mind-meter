@@ -111,6 +111,12 @@ https://mind-meter-api.onrender.com
 
 https://abhishek-24917.github.io/mind-meter/
 
+## Disclaimer
+
+Mind Meter is an educational machine learning project.
+Its predictions are not medical diagnoses or a substitute
+for professional mental health advice.
+
 ## Author
 
 **Abhishek Jha**
