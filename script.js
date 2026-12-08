@@ -1,7 +1,7 @@
 (() => {
   "use strict";
 
-  const API_BASE = "https://mansik-santulan-score.onrender.com";
+  const API_BASE = "https://mind-meter-api.onrender.com";
 
   // ---------- elements ----------
   const form = document.getElementById("predict-form");
